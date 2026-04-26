@@ -1,0 +1,105 @@
+* {
+  box-sizing: border-box; /* Faz com que padding e borda não aumentem o tamanho total do elemento */
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif; /* Define a fonte do site */
+  background-color: #f4f6f8; /* Cor de fundo da página */
+  color: #333; /* Cor padrão do texto */
+  margin: 0; /* Remove margem padrão do navegador */
+  padding: 0; /* Remove espaçamento interno padrão */
+}
+
+main {
+  width: 90%; /* Ocupa 90% da largura da tela */
+  max-width: 900px; /* Limita a largura máxima */
+  margin: 40px auto; /* Centraliza na tela e adiciona espaço em cima/baixo */
+}
+
+h1 {
+  text-align: center; /* Centraliza o título */
+  color: #222; /* Cor do título */
+  margin-bottom: 30px; /* Espaço abaixo do título */
+}
+
+form {
+  background-color: #ffffff; /* Fundo branco do formulário */
+  padding: 25px; /* Espaçamento interno */
+  border-radius: 10px; /* Bordas arredondadas */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.08); /* Sombra leve */
+}
+
+fieldset {
+  border: 1px solid #ccc; /* Borda cinza */
+  border-radius: 8px; /* Bordas arredondadas */
+  padding: 20px; /* Espaço interno */
+}
+
+legend {
+  font-weight: bold; /* Texto em negrito */
+  padding: 0 8px; /* Espaço lateral */
+}
+
+label {
+  font-weight: bold; /* Deixa o texto do label em negrito */
+}
+
+input {
+  width: 100%; /* Ocupa toda a largura */
+  padding: 10px; /* Espaço interno */
+  margin-top: 6px; /* Espaço acima */
+  border: 1px solid #bbb; /* Borda cinza */
+  border-radius: 6px; /* Bordas arredondadas */
+  font-size: 15px; /* Tamanho da fonte */
+}
+
+input:focus {
+  outline: none; /* Remove a borda padrão azul */
+  border-color: #2563eb; /* Muda a cor da borda ao clicar */
+}
+
+button {
+  background-color: #2563eb; /* Cor azul do botão */
+  color: white; /* Texto branco */
+  border: none; /* Remove borda */
+  padding: 10px 14px; /* Espaço interno */
+  margin: 5px 5px 0 0; /* Espaçamento externo */
+  border-radius: 6px; /* Bordas arredondadas */
+  cursor: pointer; /* Muda o cursor para mão */
+  font-size: 15px; /* Tamanho da fonte */
+}
+
+button:hover {
+  background-color: #1d4ed8; /* Cor mais escura ao passar o mouse */
+}
+
+table {
+  width: 100%; /* Tabela ocupa toda largura */
+  margin-top: 30px; /* Espaço acima */
+  border-collapse: collapse; /* Junta as bordas */
+  background-color: #ffffff; /* Fundo branco */
+}
+
+th,
+td {
+  border: 1px solid #ccc; /* Bordas das células */
+  padding: 10px; /* Espaço interno */
+  text-align: center; /* Centraliza o texto */
+}
+
+th {
+  background-color: #2563eb; /* Fundo azul do cabeçalho */
+  color: white; /* Texto branco */
+}
+
+p {
+  background-color: #ffffff; /* Fundo branco */
+  padding: 12px; /* Espaço interno */
+  border-radius: 6px; /* Bordas arredondadas */
+  text-align: center; /* Centraliza texto */
+  font-weight: bold; /* Negrito */
+}
+
+span {
+  color: #2563eb; /* Cor azul para destaque */
+}
